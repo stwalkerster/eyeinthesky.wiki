@@ -1,0 +1,11 @@
+== Raw ==
+
+ =raw <CMD>
+
+Sends a raw IRC command to the server
+
+== Config ==
+
+ =config <get|set|del> <option> [new value]
+
+Sets a configuration option
