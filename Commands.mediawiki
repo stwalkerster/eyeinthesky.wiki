@@ -6,6 +6,10 @@ Sends a raw IRC command to the server
 
 == Config ==
 
- =config <get|set|del> <option> [new value]
+ =config <subcommand>
+
+ <subcommand> := <configcommand>|<setcommand>|save|rehash
+ <configcommand> := get|del <configoption>
+ <setcommand := set <configoption> <newvalue>
 
 Sets a configuration option
