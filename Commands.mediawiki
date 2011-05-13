@@ -28,7 +28,6 @@ Stops the bot.
  <setcmd> := set <flag> user|page|summary <regex>
 
 Modifies stalk commands
-
 Use "add <flag>" to add a new stalk flag, then "set <flag> user|page|summary <regex>" to set up the monitoring for that stalk.
 
 == Access ==
