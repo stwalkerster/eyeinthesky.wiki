@@ -30,3 +30,11 @@ Stops the bot.
 Modifies stalk commands
 
 Use "add <flag>" to add a new stalk flag, then "set <flag> user|page|summary <regex>" to set up the monitoring for that stalk.
+
+== Access ==
+
+ =access list|<addcmd>|<delcmd>
+ <addcmd> := add <hostmask> Developer|Superuser|Advanced|Normal|Semiignored|Ignored
+ <delcmd> := del <hostmask>
+
+Modifies the access list
