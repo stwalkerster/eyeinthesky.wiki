@@ -1,7 +1,7 @@
 ## Raw ##
-
- =raw <CMD>
-
+```
+=raw <CMD>
+```
 Sends a raw IRC command to the server
 
 ## Config ##
