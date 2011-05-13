@@ -13,3 +13,14 @@ Sends a raw IRC command to the server
  <setcommand := set <configoption> <newvalue>
 
 Sets a configuration option
+
+== Quit ==
+
+ =quit
+
+Stops the bot.
+
+== Stalk ==
+
+
+Modifies stalk commands
