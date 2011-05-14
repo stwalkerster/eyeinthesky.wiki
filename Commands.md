@@ -47,3 +47,13 @@ Requires: Superuser.
 <delcmd> := del <hostmask>
 ```
 Modifies the access list
+
+## Version ##
+Requires: Developer.
+```
+=version update|<switchcmd>|list
+```
+```
+<switchcmd> := switch <tag>
+```
+Updates the list of tags, updates the bot to the specified tag, and lists the available tags
