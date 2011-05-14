@@ -1,10 +1,12 @@
 ## Raw ##
+Requires: Developer.
 ```
 =raw <CMD>
 ```
 Sends a raw IRC command to the server
 
 ## Config ##
+Requires: Developer.
 ```
 =config <subcommand>
 ```
@@ -16,12 +18,14 @@ Sends a raw IRC command to the server
 Sets a configuration option
 
 ## Quit ##
+Requires: Superuser.
 ```
 =quit
 ```
 Stops the bot.
 
 ## Stalk ##
+Requires: Advanced.
 ```
 =stalk <addcmd>|<setcmd>
 ```
@@ -34,6 +38,7 @@ Modifies stalk commands
 Use "add <flag>" to add a new stalk flag, then "set <flag> user|page|summary <regex>" to set up the monitoring for that stalk.
 
 ## Access ##
+Requires: Superuser.
 ```
 =access list|<addcmd>|<delcmd>
 ```
