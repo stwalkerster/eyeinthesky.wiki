@@ -27,11 +27,14 @@ Stops the bot.
 ## Stalk ##
 Requires: Advanced.
 ```
-=stalk <addcmd>|<setcmd>
+=stalk <addcmd>|<delcmd>|<setcmd>|list
 ```
 ```
-<addcmd> := add|del <flag>
-<setcmd> := set <flag> user|page|summary <regex>
+<addcmd> := add <flag> [simple|complex]
+<delcmd> := del <flag>
+<setcmd> := set <flag> <simplevalue>|<complexvalue>
+<simplevalue> := page|user|summary <regex>
+<complexvalue> := xml <xml fragment>
 ```
 
 Modifies stalk commands
