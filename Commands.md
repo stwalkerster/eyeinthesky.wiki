@@ -38,7 +38,27 @@ Requires: Advanced.
 ```
 
 Modifies stalk commands
-Use "add <flag>" to add a new stalk flag, then "set <flag> user|page|summary <regex>" to set up the monitoring for that stalk.
+Use "add <flag> simple" to add a new simple stalk flag, then "set <flag> user|page|summary <regex>" to set up the monitoring for that stalk.
+Use "add <flag> complex" to add a new complex stalk, then "set xml <xmlfragment>" to set the search tree for the complex stalk.
+
+A complex stalk XML search tree is an XML root element from the list: and, or, not, true, false, user, page, summary. and and or MUST have two child nodes, not MUST have one child node, and the rest MUST have zero child nodes. user, page, and summary MUST have an attribute called value containing a regular expression to match.
+
+For example:
+
+```
+      <and>
+        <or>
+          <page value="Wikipedia:New contributors' help page"/>
+          <page value="Wikipedia:Help Desk"/>
+        </or>
+        <and>
+          <not>
+            <user value="Stwalkerster"/>
+          </not>
+          <summary value="/\* New Section \*/"/>
+        </and>
+      </and>
+```
 
 ## Access ##
 Requires: Superuser.
