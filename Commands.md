@@ -27,12 +27,14 @@ Stops the bot.
 ## Stalk ##
 Requires: Advanced.
 ```
-=stalk <addcmd>|<delcmd>|<setcmd>|list
+=stalk <addcmd>|<delcmd>|<setcmd>|list|<convertcmd>|<mailcmd>
 ```
 ```
 <addcmd> := add <flag> [simple|complex]
 <delcmd> := del <flag>
 <setcmd> := set <flag> <simplevalue>|<complexvalue>
+<convertcmd> := convert <flag>
+<mailcmd> := mail <flag> true|false
 <simplevalue> := page|user|summary <regex>
 <complexvalue> := xml <xml fragment>
 ```
@@ -59,6 +61,10 @@ For example:
         </and>
       </and>
 ```
+
+Use the convert option to convert a simple stalk into a complex stalk.
+
+Use the mail option to enable or disable logging of stalk triggers via email. By default, every stalk has it enabled.
 
 ## Access ##
 Requires: Superuser.
