@@ -71,6 +71,12 @@ Requires: Superuser.
 ```
 Modifies the access list
 
+## Mail ##
+Requires: Developer
+```
+=mail
+```
+Sends the stalk log to stwalkerster@helpmebot.org.uk
 # Future commands #
 ## Version ##
 Requires: Developer.
