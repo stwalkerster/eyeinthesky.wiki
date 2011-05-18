@@ -82,7 +82,14 @@ Requires: Developer
 ```
 =mail
 ```
-Sends the stalk log to stwalkerster@helpmebot.org.uk
+Sends the stalk log to stwalkerster@helpmebot.org.uk, then clears the stalk log.
+
+## Clear ##
+Requires: Developer
+```
+=clear
+```
+Clears the stalk log.
 # Future commands #
 ## Version ##
 Requires: Developer.
