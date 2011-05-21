@@ -27,7 +27,7 @@ Stops the bot.
 ## Stalk ##
 Requires: Advanced.
 ```
-=stalk <addcmd>|<delcmd>|<setcmd>|list|<convertcmd>|<mailcmd>|<descriptioncmd>
+=stalk <addcmd>|<delcmd>|<setcmd>|list|<convertcmd>|<mailcmd>|<descriptioncmd>|<expirycmd>
 ```
 ```
 <addcmd> := add <flag> [simple|complex]
@@ -36,6 +36,7 @@ Requires: Advanced.
 <convertcmd> := convert <flag>
 <mailcmd> := mail <flag> true|false
 <descriptioncmd> := description <flag> <description>
+<expirycmd> := expiry <flag> <expiry date>
 <simplevalue> := page|user|summary <regex>
 <complexvalue> := xml <xml fragment>
 ```
