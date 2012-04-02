@@ -93,13 +93,12 @@ Requires: Developer
 =clear
 ```
 Clears the stalk log.
-# Future commands #
+
 ## Version ##
 Requires: Developer.
 ```
-=version update|<switchcmd>|list
+=version
 ```
-```
-<switchcmd> := switch <tag>
-```
-Updates the list of tags, updates the bot to the specified tag, and lists the available tags
+Shows the current bot version.
+# Future commands #
+(none planned)
