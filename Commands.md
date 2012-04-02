@@ -30,7 +30,7 @@ Requires: Advanced.
 =stalk <addcmd>|<delcmd>|<setcmd>|list|<convertcmd>|<mailcmd>|<descriptioncmd>|<expirycmd>
 ```
 ```
-<addcmd> := add <flag> [simple|complex]
+<addcmd> := add <flag>
 <delcmd> := del <flag>
 <setcmd> := set <flag> <simplevalue>|<complexvalue>
 <convertcmd> := convert <flag>
